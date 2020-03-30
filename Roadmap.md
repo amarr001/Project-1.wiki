@@ -24,5 +24,10 @@ _Research Team_
 
 **Wednesday 1st** - Frontend to refine appearance/styling, backend to bugtest.
 
+_Frontend to refine appearance/styling_
+Using 
+
+_Backend to bugtest_
+
 Saturday 4th - Stretch goals to be split amongst team and implemented into site. Final opportunity for any bugtesting. Readme needs to be written. (Need to write out presentation?)
 
