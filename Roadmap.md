@@ -18,6 +18,10 @@ _Backend to add API functionality_
 * Australia news function that generates three (cards?) that display article (image?), title & description - when clicked they link to news page.
 * State news (Which receives a state variable and then generates three (cards?) that display article (image?), title & description - when clicked they link to news page.)
 
+_Research Team_
+* Find a healthy recipe api
+* Test api on local machine and if happy with results push to your branch (Happy to help if you need it)
+
 **Wednesday 1st** - Frontend to refine appearance/styling, backend to bugtest.
 
 Saturday 4th - Stretch goals to be split amongst team and implemented into site. Final opportunity for any bugtesting. Readme needs to be written. (Need to write out presentation?)
