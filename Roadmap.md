@@ -2,7 +2,7 @@ QIG Development Roadmap
 
 Saturday 28th - Establish foundations of project, Frontend to decide upon framework, Backend to decide upon API.
 
-**Monday 30th** 
+-----------------------------------------------**Monday 30th**-----------------------------------------------
 
 _Frontend to produce a minimum viable webpage_
 * Header
@@ -22,12 +22,26 @@ _Research Team_
 * Find a healthy recipe api
 * Test api on local machine and if happy with results push to your branch (Happy to help if you need it)
 
-**Wednesday 1st** - Frontend to refine appearance/styling, backend to bugtest.
+-----------------------------------------------**Wednesday 1st**-----------------------------------------------
 
 _Frontend to refine appearance/styling_
-Using 
+* Using CSS and Tailwinds we need to make the page look visually appealing.
+* Design needs to be responsive.
+* (Depending on how we're tracking we may need to discuss implementing our stretch goals on the page and how best to do that.)
 
 _Backend to bugtest_
+* Need to test the site on Chrome, Safari, Firefox, Opera & IE to ensure it works.
+* Try and break the site the best way we can.
+* Track any bugs or strange behaviours and attempt to solve issues.
 
-Saturday 4th - Stretch goals to be split amongst team and implemented into site. Final opportunity for any bugtesting. Readme needs to be written. (Need to write out presentation?)
+Note: Thayer and Matt to help either front or back depending on where we're up to.
+
+-----------------------------------------------**Saturday 4th**-----------------------------------------------
+
+_Whole team_
+* Any last minutes bugs with front or back to be fixed.
+* If time allows need to implement any stretch goals. (Potentially swap those who were on front to back and those on back to front to ensure everyone gets a chance to do everything.)
+* Need to merge any remaining changes to the master branch and upload to github pages.
+* Need to write a Readme for the project and take screenshots.
+* May need to write out our presentation also?
 
